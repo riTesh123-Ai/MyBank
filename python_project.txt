@@ -1,0 +1,18 @@
+1.users
+      users_acno interger primary key autoincrement
+      users_pass text
+      users_name text
+      users_mob text
+      users_email text
+      users_bal float
+      users_adhar text
+      users_opendate text
+
+2. txn
+     txn_id interger primary key autoincrement
+     txt_acno interger 
+     txn_type text
+     txn_date text
+     txn_amt float
+     txn_update_bal float
+       
